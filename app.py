@@ -30,7 +30,7 @@ from src.preprocessing import calibrate, engineer_features
 MODELS_DIR = os.environ.get('MODELS_DIR', 'models')
 
 # Edit this to point the GitHub button at your own repo.
-GITHUB_URL = os.environ.get('GITHUB_URL', 'https://github.com/saijishnup/credit-risk')
+GITHUB_URL = os.environ.get('GITHUB_URL', 'https://github.com/saijishnup/Credit-Risk-Predictor')
 
 
 def load_artifacts():
