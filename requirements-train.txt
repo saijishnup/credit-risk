@@ -1,0 +1,5 @@
+# Training notebook + tests = runtime deps + these
+-r requirements.txt
+seaborn==0.13.2
+imbalanced-learn==0.14.2
+pytest==9.1.1

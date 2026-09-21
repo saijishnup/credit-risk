@@ -1,0 +1,9 @@
+# Runtime deps — what app.py needs (used as-is by the hosted demo)
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.8
+scikit-learn==1.8.0
+xgboost==3.4.1
+lightgbm==4.7.0
+gradio==6.26.0
+joblib==1.5.3
